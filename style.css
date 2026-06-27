@@ -1,0 +1,70 @@
+body{
+    margin:0;
+    font-family:Tahoma;
+    background:#1e1e1e; /* خاکستری خیلی تیره برای پس‌زمینه اصلی */
+    color:white;
+    direction:rtl;
+}
+
+header{
+    background:#2c2c2c; /* خاکستری متوسط برای هدر */
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    color:#4caf50; /* سبز جذاب برای تیتر اصلی */
+    font-size:42px;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    background:#4caf50; /* دکمه‌های منو به رنگ سبز */
+    padding:10px 20px;
+    margin:5px;
+    border-radius:8px;
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:30px;
+    background:#2a2a2a; /* خاکستری برای باکس اصلی محتوا */
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+img{
+    width:100%;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+h2{
+    color:#81c784; /* سبز روشن‌تر برای تیترهای داخلی */
+}
+
+.movie{
+    background:#333333; /* خاکستری روشن‌تر برای باکس فیلم‌ها */
+    padding:20px;
+    margin-top:25px;
+    border-radius:12px;
+}
+
+p{
+    line-height:35px;
+    font-size:18px;
+}
+
+footer{
+    text-align:center;
+    background:#2c2c2c; /* خاکستری مشابه هدر برای فوتر */
+    padding:20px;
+    margin-top:40px;
+}
